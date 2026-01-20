@@ -1,0 +1,71 @@
+body {
+    background-color: beige;
+    margin: 20px;
+    min-height: 95vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.webpage {
+    flex: 1;
+    height: 100%;
+}
+
+h1 {
+    font-size: 4rem;
+    margin-bottom: 100px;
+}
+
+img {
+    height: 200px;
+    float: left;
+    margin-right: 10px;
+}
+
+.divs {
+    width: 50%;
+}
+
+.div1 {
+    float: left;
+}
+
+.div2 {
+    float: right;
+}
+
+span {
+    color: sienna;
+}
+
+footer {
+    clear: both;
+    text-align: right;
+    color: sienna;
+}
+
+.contact {
+    text-align: left;
+}
+
+@media (max-width: 680px) {
+    h1 {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .divs {
+        width: 100%;
+        display: block;
+    }
+
+    img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    h2, .text {
+        text-align: justify;
+    }
+}
